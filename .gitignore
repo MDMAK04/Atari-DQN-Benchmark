@@ -1,0 +1,11 @@
+# Environnement virtuel & cache Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Ignorer uniquement les logs CSV
+*.csv
+
+# Fichiers système / IDE
+.DS_Store
+.vscode/

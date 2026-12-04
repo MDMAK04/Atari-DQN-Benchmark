@@ -1,0 +1,8 @@
+torch
+gymnasium[atari]
+ale-py
+streamlit
+opencv-python
+pandas
+numpy
+matplotlib
