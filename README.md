@@ -93,9 +93,11 @@ Le projet intègre une interface web complète (`app.py`) permettant de :
 
 ### Captures de l'Interface Streamlit
 
-| Simulation en Direct : ResNet (`26 pts` en `904 pas`) | Onglet Courbes d'Apprentissage : CNN (`streamlit_cnn_curve.png`) |
+| Simulation en Direct : ResNet (`40 pts` en `1164 pas`) | Simulation en Direct : CNN (`13 pts` en `540 pas`) |
 | :---: | :---: |
-| <img src="results/plots/streamlit_dueling_resnet.png" alt="Interface Streamlit Dueling-ResNet" width="100%"> | <img src="results/plots/streamlit_cnn_curve.png" alt="Interface Streamlit Courbes CNN" width="100%"> |
+| ![Interface Streamlit ResNet](results/plots/streamlit_dueling_resnet.png) | ![Interface Streamlit CNN](results/plots/streamlit_cnn_curve.png) |
+
+---
 
 ### Enregistrements Vidéo des Agents ($\varepsilon = 0$)
 * 🎬 **ResNet (`Dueling-ResNet`) :** [`results/videos/agent_resnet_play-episode-0.mp4`](results/videos/agent_resnet_play-episode-0.mp4)
