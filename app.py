@@ -35,12 +35,6 @@ show_attn = st.sidebar.checkbox("Superposer la carte d'attention (ViT)", value=T
 run_demo = st.sidebar.button("Lancer l'agent en direct", type="primary")
 
 # Statut des modèles disponibles dans saved_models/
-st.sidebar.divider()
-st.sidebar.subheader("État des poids (.pt)")
-for name, (_, path) in MODELS.items():
-    status = "Prêt" if os.path.exists(path) else "Manquant"
-    st.sidebar.write(f"**{name.split(' ')[0]}** : {status}")
-
 tab_demo, tab_curves, tab_plots = st.tabs([
     "1. Démonstration en direct",
     "2. Courbes d'apprentissage (CSV)",
